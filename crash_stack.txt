@@ -1,0 +1,74 @@
+Minimal Flutter Counter app, Flutter 3.41.9+ohos-1.0.4, HarmonyOS 7.0.0.111 API 26.
+
+Reason: Signal:SIGSEGV(SEGV_MAPERR)@0xffffffffffff3388
+Fault thread info:
+Tid:59022, Name:om.looptry.jiwu
+#00 pc ffffffffffff3388 Not mapped
+#01 pc 000000000012a5c8 /data/storage/el1/bundle/libs/arm64/libapp.so(e0344fe1f24d96a10e4f8339a623e7c1)
+#02 pc 000000000016db6c /data/storage/el1/bundle/libs/arm64/libapp.so(e0344fe1f24d96a10e4f8339a623e7c1)
+#03 pc 000000000016dae0 /data/storage/el1/bundle/libs/arm64/libapp.so(e0344fe1f24d96a10e4f8339a623e7c1)
+#04 pc 00000000002dce78 /data/storage/el1/bundle/libs/arm64/libapp.so(e0344fe1f24d96a10e4f8339a623e7c1)
+#05 pc 000000000016da3c /data/storage/el1/bundle/libs/arm64/libapp.so(e0344fe1f24d96a10e4f8339a623e7c1)
+#06 pc 00000000002e2b0c /data/storage/el1/bundle/libs/arm64/libapp.so(e0344fe1f24d96a10e4f8339a623e7c1)
+#07 pc 00000000002eea18 /data/storage/el1/bundle/libs/arm64/libapp.so(e0344fe1f24d96a10e4f8339a623e7c1)
+#08 pc 00000000002ee9d4 /data/storage/el1/bundle/libs/arm64/libapp.so(e0344fe1f24d96a10e4f8339a623e7c1)
+#09 pc 00000000002ee8f4 /data/storage/el1/bundle/libs/arm64/libapp.so(e0344fe1f24d96a10e4f8339a623e7c1)
+#10 pc 00000000002e58b0 /data/storage/el1/bundle/libs/arm64/libapp.so(e0344fe1f24d96a10e4f8339a623e7c1)
+#11 pc 00000000002e56d0 /data/storage/el1/bundle/libs/arm64/libapp.so(e0344fe1f24d96a10e4f8339a623e7c1)
+#12 pc 00000000002e4fe4 /data/storage/el1/bundle/libs/arm64/libapp.so(e0344fe1f24d96a10e4f8339a623e7c1)
+#13 pc 00000000002e4980 /data/storage/el1/bundle/libs/arm64/libapp.so(e0344fe1f24d96a10e4f8339a623e7c1)
+#14 pc 00000000002e25a4 /data/storage/el1/bundle/libs/arm64/libapp.so(e0344fe1f24d96a10e4f8339a623e7c1)
+#15 pc 00000000002e2564 /data/storage/el1/bundle/libs/arm64/libapp.so(e0344fe1f24d96a10e4f8339a623e7c1)
+#16 pc 00000000002e2408 /data/storage/el1/bundle/libs/arm64/libapp.so(e0344fe1f24d96a10e4f8339a623e7c1)
+#17 pc 00000000002e2264 /data/storage/el1/bundle/libs/arm64/libapp.so(e0344fe1f24d96a10e4f8339a623e7c1)
+#18 pc 00000000002e21b4 /data/storage/el1/bundle/libs/arm64/libapp.so(e0344fe1f24d96a10e4f8339a623e7c1)
+#19 pc 00000000002e2088 /data/storage/el1/bundle/libs/arm64/libapp.so(e0344fe1f24d96a10e4f8339a623e7c1)
+#20 pc 00000000002e2000 /data/storage/el1/bundle/libs/arm64/libapp.so(e0344fe1f24d96a10e4f8339a623e7c1)
+#21 pc 00000000002e1ea4 /data/storage/el1/bundle/libs/arm64/libapp.so(e0344fe1f24d96a10e4f8339a623e7c1)
+#22 pc 00000000002e1158 /data/storage/el1/bundle/libs/arm64/libapp.so(e0344fe1f24d96a10e4f8339a623e7c1)
+#23 pc 00000000002e1124 /data/storage/el1/bundle/libs/arm64/libapp.so(e0344fe1f24d96a10e4f8339a623e7c1)
+#24 pc 00000000002fdc78 /data/storage/el1/bundle/libs/arm64/libapp.so(e0344fe1f24d96a10e4f8339a623e7c1)
+#25 pc 0000000000158ddc /data/storage/el1/bundle/libs/arm64/libapp.so(e0344fe1f24d96a10e4f8339a623e7c1)
+#26 pc 00000000002fdc78 /data/storage/el1/bundle/libs/arm64/libapp.so(e0344fe1f24d96a10e4f8339a623e7c1)
+#27 pc 000000000014d248 /data/storage/el1/bundle/libs/arm64/libapp.so(e0344fe1f24d96a10e4f8339a623e7c1)
+#28 pc 00000000002fd988 /data/storage/el1/bundle/libs/arm64/libapp.so(e0344fe1f24d96a10e4f8339a623e7c1)
+#29 pc 000000000014ce24 /data/storage/el1/bundle/libs/arm64/libapp.so(e0344fe1f24d96a10e4f8339a623e7c1)
+#30 pc 000000000012cccc /data/storage/el1/bundle/libs/arm64/libapp.so(e0344fe1f24d96a10e4f8339a623e7c1)
+#31 pc 0000000000d85bb8 /data/storage/el1/bundle/libs/arm64/libflutter.so(0772ad529577e6edb0b29317806fcc4e6323817b)
+#32 pc 0000000000d94c0c /data/storage/el1/bundle/libs/arm64/libflutter.so(0772ad529577e6edb0b29317806fcc4e6323817b)
+#33 pc 0000000000d9b280 /data/storage/el1/bundle/libs/arm64/libflutter.so(0772ad529577e6edb0b29317806fcc4e6323817b)
+#34 pc 0000000000c62f2c /data/storage/el1/bundle/libs/arm64/libflutter.so(0772ad529577e6edb0b29317806fcc4e6323817b)
+#35 pc 0000000000d089cc /data/storage/el1/bundle/libs/arm64/libflutter.so(0772ad529577e6edb0b29317806fcc4e6323817b)
+#36 pc 00000000003c78a0 /data/storage/el1/bundle/libs/arm64/libflutter.so(0772ad529577e6edb0b29317806fcc4e6323817b)
+#37 pc 000000000001bd10 /system/lib64/platformsdk/libuv.so(uv__async_io+536)
+#38 pc 0000000000031d84 /system/lib64/platformsdk/libuv.so(uv__io_poll+1300)
+#39 pc 000000000001ce68 /system/lib64/platformsdk/libuv.so(uv_run+1004)
+#40 pc 000000000007b240 /system/lib64/platformsdk/libruntime.z.so(OHOS::AbilityRuntime::OHOSLoopHandler::OnTriggered()+104)
+#41 pc 0000000000035b54 /system/lib64/chipset-sdk-sp/libeventhandler.z.so
+#42 pc 0000000000016220 /system/lib64/chipset-sdk-sp/libeventhandler.z.so(OHOS::AppExecFwk::(anonymous namespace)::EventRunnerImpl::Run()+2400)
+#43 pc 000000000004139c /system/lib64/chipset-sdk-sp/libeventhandler.z.so(OHOS::AppExecFwk::EventRunner::Run()+380)
+#44 pc 00000000000dfe5c /system/lib64/platformsdk/libappkit_native.z.so(OHOS::AppExecFwk::MainThread::Start()+312)
+#45 pc 000000000000b6e0 /system/lib64/appspawn/appspawn/libappspawn_ace.z.so(RunChildProcessor(AppSpawnContent*, AppSpawnClient*)+800)
+#46 pc 000000000000d684 /system/bin/appspawn(AppSpawnChild+512)
+#47 pc 000000000001bf60 /system/bin/appspawn(ProcessPreFork+3268)
+#48 pc 000000000001abb0 /system/bin/appspawn(ProcessSpawnReqMsg+2560)
+#49 pc 0000000000017834 /system/bin/appspawn(OnReceiveRequest+652)
+#50 pc 0000000000017ba4 /system/lib64/chipset-sdk-sp/libbegetutil.z.so(HandleRecvMsg_+384)
+#51 pc 00000000000174bc /system/lib64/chipset-sdk-sp/libbegetutil.z.so(HandleStreamEvent_+152)
+#52 pc 00000000000146a4 /system/lib64/chipset-sdk-sp/libbegetutil.z.so(ProcessEvent+604)
+#53 pc 000000000001408c /system/lib64/chipset-sdk-sp/libbegetutil.z.so(RunLoop_.llvm.8785826597942003330+680)
+#54 pc 00000000000140d4 /system/bin/appspawn(AppSpawnRun+216)
+#55 pc 000000000001162c /system/bin/appspawn(main+1092)
+#56 pc 00000000000b6058 /system/lib/ld-musl-aarch64.so.1(libc_start_main_stage2+84)
+
+Registers:
+x0:ffffffffffff3388 x1:0000005af0227590 x2:fffffffffffffff3 x3:617465546f6b656e
+x4:617465546f6b656e x5:6e656b6f54657461 x6:6e656b6f54657461 x7:0000005aff5494f0
+x8:0000000000000000 x9:ffffffffffff3388 x10:0000000000000045 x11:c3a5c85c97cb3127
+x12:9ae16a3b2f90404f x13:54e6f8300536f65f x14:7a05846e084d9f52 x15:0000007eb3ac27a0
+x16:0000000000000000 x17:0000005aefef96f8 x18:00000000000001d3 x19:0000005d4b9adb7c
+x20:fffffffffffe6710 x21:0000005aeffb62c0 x22:0000005e00008081 x23:0000005b000deae0
+x24:0000005e00008081 x25:0000007eb32ea000 x26:0000005aefef9000 x27:0000005e01000080
+x28:000000080000005e x29:0000007eb3ac27a8
+lr:0000005d4b96a5cc sp:0000007eb3ac27a0 pc:ffffffffffff3388
+pstate:0000000060001800 esr:0000000082000004
